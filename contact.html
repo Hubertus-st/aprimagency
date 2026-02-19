@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - APRIMA</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="https://wa.me/237670982314" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="Logo APRIMA" class="logo">
+                    <div class="logo-text"><strong>APRIMA</strong><span>Academic & Professional Immigration</span></div>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li class="dropdown">
+                        <a href="services.html">Services <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="services.html#immigration">Immigration & Visa</a></li>
+                            <li><a href="services.html#langues">Apprentissage des Langues</a></li>
+                            <li><a href="services.html#traduction">Traduction & Authentification</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">Qui sommes-nous?</a></li>
+                    <li><a href="articles.html">Articles & Témoignages</a></li>
+                    <li><a href="contact.html" class="active">Contactez-nous</a></li>
+                </ul>
+            </nav>
+            <div class="utility-area">
+                <button class="lang-btn"><i class="fas fa-globe"></i></button>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section hero-page hero-contact reveal-fx">
+            <div class="hero-content">
+                <h1>Nous sommes là pour vous</h1>
+                <p>Contactez-nous et soyez assuré que vous êtes au bon endroit.</p>
+            </div>
+        </section>
+
+        <section class="padding-y bg-light">
+            <div class="container contact-grid">
+
+                <div id="form-section" class="form-container reveal-fx">
+                    <h2 class="text-center">Pré-enregistrement en ligne</h2>
+                    <p style="text-align:center; color:green; font-size:0.9rem; margin-bottom:20px;">Informations confidentielles pour évaluation de profil.</p>
+                    
+                    <form id="pre-enrollment-form" action="https://formspree.io/f/xvgerlok" method="POST">
+                        <div class="form-group">
+                            <label>Nom et Prénom:*</label>
+                            <input type="text" name="nom" required>
+                        </div>
+                        <div class="form-group" style="display: flex; gap: 20px;">
+                            <div style="flex: 1;"><label>Âge :*</label><input type="number" name="age" required></div>
+                            <div style="flex: 1;">
+                                <label>Sexe :*</label>
+                                <select name="sexe" required>
+                                    <option value="">Sélectionner...</option>
+                                    <option value="H">Homme</option><option value="F">Femme</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email :*</label><input type="email" name="replyto" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Téléphone :*</label><input type="tel" name="tel" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Lieu de Résidence :*</label><input type="text" name="residence" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Pays Sollicité :*</label>
+                            <select name="pays" required>
+                                <option value="">Sélectionner...</option>
+                                <option value="Allemagne">Allemagne</option><option value="Belgique">Belgique</option>
+                                <option value="Italie">Italie</option>
+                                <option value="Luxembourg">Luxembourg</option><option value="Russie">Russie</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Motif :*</label>
+                            <select name="motif" required>
+                                <option value="">Sélectionner...</option>
+                                <option value="Etudes">Études</option><option value="Travail">Travail</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Niveau d'Études :*</label><input type="text" name="niveau" required placeholder="Ex: Bac, BTS, Licence...">
+                        </div>
+                        <div class="form-group">
+                            <label>Première procédure ?</label>
+                            <select name="premiere_procedure"><option value="">Sélectionner...</option><option value="Oui">Oui</option><option value="Non">Non</option></select>
+                        </div>
+                        <div class="form-group">
+                            <label>Attentes (Facultatif) :</label><textarea name="attentes" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="cta-button" style="width:100%;">Soumettre l'Enregistrement</button>
+                    </form>
+                </div>  
+   
+                <div style="display: flex; flex-direction: column; gap: 30px;">
+                    
+                    <div class="animation-box reveal-fx">
+                        <i class="fas fa-envelope-open-text fa-3x" style="margin-bottom: 20px; color: var(--color-accent);"></i>
+                        <h3>Comment pouvons-nous aider ?</h3>
+                        <div style="font-size: 1.1rem; margin-bottom: 10px;">Je souhaite :</div>
+                        <div class="typing-container">
+                            <span id="typing-text"></span><span style="animation: blink 0.7s infinite;">|</span>
+                        </div>
+                        <p style="font-size: 0.9rem; margin-top: 10px; color: #eee;">Utilisez le formulaire ci-dessous pour une demande libre.</p>
+                    </div>
+
+                    <div id="mail-section" class="form-container reveal-fx" style="background: #f8fafc;">
+                        <h3 class="text-center">Message Direct</h3>
+                        <form id="mail-message-form" action="https://formspree.io/f/xkgdbyno" method="POST"> 
+                            <div class="form-group"><label>Nom :</label><input type="text" name="message-nom" required></div>
+                            <div class="form-group"><label>Email :</label><input type="email" name="message-mail" required></div>
+                            <div class="form-group"><label>Sujet :</label><input type="text" name="message-sujet" required></div>
+                            <div class="form-group"><label>Message :</label><textarea name="message-libre" rows="4"></textarea></div>
+                            <button type="submit" class="cta-button secondary-cta" style="width:100%;">Envoyer le Message</button>
+                        </form>
+                    </div>
+
+                    <div class="form-container reveal-fx">
+                        <h3 class="text-center">FAQ Rapide</h3>
+                        <form id="faq-form" action="https://formspree.io/f/xovgwrva" method="POST">
+                            <div class="form-group"><label>Email pour réponse :</label><input type="email" name="faq-mail" required></div>
+                            <div class="form-group">
+                                <label>Question :</label>
+                                <select name="Question_Choisie" required>
+                                    <option value="">-- Choisir --</option>
+                                    <option value="Cout">Combien coûte la procédure ?</option>
+                                    <option value="Localisation">Où êtes-vous situés ?</option>
+                                    <option value="Travail_All">Contrat travail Allemagne ?</option>
+                                    <option value="Bourse_Ru">Bourse Russie ?</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="cta-button secondary-cta" style="width:100%;">Poser la question</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="index.html"><img src="images/logo.png" alt="Logo" style="height: 80px; margin-bottom: 15px;"></a>
+                <h3>APRIMA</h3>
+                <p><strong>Academic and Professional Immigration Agency</strong>. Votre partenaire de confiance.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="about.html">Qui sommes-nous?</a></li>
+                    <li><a href="articles.html">Articles & Témoignages</a></li>
+                    <li><a href="contact.html">Contactez-nous</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h4>Contact & Infos</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Yaoundé, Centre, Cameroun</p>
+                <p><i class="fas fa-phone-alt"></i> +237 698 85 35 55</p>
+                <p><i class="fas fa-phone-alt"></i> +237 670 98 23 14</p>
+                <p><i class="fas fa-envelope"></i> aprimagency@gmail.com</p>
+            </div>
+            <div class="footer-col footer-social">
+                <h4>Suivez-nous</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=61582311824673" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+            &copy; 2025 APRIMA. Tous droits réservés.
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
